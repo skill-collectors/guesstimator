@@ -59,12 +59,12 @@
 		<TgHeadingMinor>You are the room host</TgHeadingMinor>
 		<TgParagraph>Use the controls below to manage the room.</TgParagraph>
 		{#if isUpdatingSizes}
-			<TgParagraph>
-				Enter new sizes (separate each size with a space):
+			<TgParagraph
+				>Enter new sizes (separate each size with a space):
 				<TgInputText name="newSizes" testId="newSizesInput" maxlength={100} bind:value={newSizes} />
-				<TgButton id="editValidSizesButton" type="success" class="m-2 inline" onclick={handleSubmitNewSizes}>
-					Save
-				</TgButton>
+				<TgButton id="editValidSizesButton" type="success" class="m-2 inline" onclick={handleSubmitNewSizes}
+					>Save</TgButton
+				>
 			</TgParagraph>
 			<TgParagraph>Or click one of the following presets:</TgParagraph>
 			<ul>
@@ -79,9 +79,9 @@
 			<TgParagraph>
 				Valid room sizes:
 				{roomData.validSizes}
-				<TgButton id="editValidSizesButton" type="secondary" class="m-2 inline" onclick={handleInitUpdateSizes}>
-					Edit
-				</TgButton>
+				<TgButton id="editValidSizesButton" type="secondary" class="m-2 inline" onclick={handleInitUpdateSizes}
+					>Edit</TgButton
+				>
 			</TgParagraph>
 		{/if}
 		<TgButton id="deleteRoomButton" type="danger" class="m-2 inline" onclick={handleDeleteRoom}>

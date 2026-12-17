@@ -19,8 +19,7 @@
 	happening you can
 	<TgLink
 		href="https://github.com/skill-collectors/guesstimator/issues/new?assignees=&labels=bug&template=bug_report.md&title="
-	>
-		create a bug report.
+		>create a bug report.
 	</TgLink>
 </TgParagraph>
 {#if errorId}
