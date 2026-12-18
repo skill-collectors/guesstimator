@@ -4,5 +4,5 @@
 		"sourceMap": true,
 		"strict": true
 	},
-	"include": ["src", "vite.config.js", "playwright.config.ts", "tests"]
+	"include": ["src", "tests", "*"]
 }
