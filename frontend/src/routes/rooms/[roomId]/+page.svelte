@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import TgButton from '$lib/components/base/TgButton.svelte';
 	import TgHeadingSub from '$lib/components/base/TgHeadingSub.svelte';
 	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
@@ -20,8 +20,8 @@
 	import { Operation, PendingOperation } from './PendingOperation';
 
 	let notFound = $state(false);
-	const roomId = $page.params.roomId ?? '';
-	const url = $page.url;
+	const roomId = page.params.roomId ?? '';
+	const url = page.url;
 
 	let clearReloadInterval: number;
 	let pingTimeout: number | undefined = undefined;
