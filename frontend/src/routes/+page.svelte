@@ -38,7 +38,8 @@
 			later, or if the problem persists for more than a day you can
 			<TgLink
 				href="https://github.com/skill-collectors/guesstimator/issues/new?assignees=&labels=bug&template=bug_report.md&title="
-				>submit a bug report.
+			>
+				submit a bug report.
 			</TgLink>
 		</TgParagraph>
 	{/if}
