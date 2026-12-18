@@ -33,7 +33,7 @@ export function buildCallbackFunction<E, R>(
     `${name}-BasicExecutionRolePolicyAttachment`,
     {
       role: lambdaRole,
-      policyArn: aws.iam.ManagedPolicies.AWSLambdaBasicExecutionRole,
+      policyArn: aws.iam.ManagedPolicy.AWSLambdaBasicExecutionRole,
     },
   );
 

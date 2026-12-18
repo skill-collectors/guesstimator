@@ -1,10 +1,10 @@
 <script>
-	import TgButton from '$lib/components/base/TgButton.svelte';
-	import TgHeadingMain from '$lib/components/base/TgHeadingMain.svelte';
-	import TgHeadingTitle from '$lib/components/base/TgHeadingTitle.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
-	import TgLink from '$lib/components/base/TgLink.svelte';
-	import { get } from '$lib/services/rest';
+	import TgButton from '#lib/components/base/TgButton.svelte';
+	import TgHeadingMain from '#lib/components/base/TgHeadingMain.svelte';
+	import TgHeadingTitle from '#lib/components/base/TgHeadingTitle.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
+	import TgLink from '#lib/components/base/TgLink.svelte';
+	import { get } from '#lib/services/rest.ts';
 	import { onMount } from 'svelte';
 
 	let isApiAvailable = $state(true);
@@ -38,7 +38,8 @@
 			later, or if the problem persists for more than a day you can
 			<TgLink
 				href="https://github.com/skill-collectors/guesstimator/issues/new?assignees=&labels=bug&template=bug_report.md&title="
-				>submit a bug report.
+			>
+				submit a bug report.
 			</TgLink>
 		</TgParagraph>
 	{/if}

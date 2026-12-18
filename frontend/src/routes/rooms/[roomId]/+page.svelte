@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import TgButton from '$lib/components/base/TgButton.svelte';
-	import TgHeadingSub from '$lib/components/base/TgHeadingSub.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
-	import * as localStorage from '$lib/services/localStorage';
-	import { GuesstimatorWebSocket } from '$lib/services/websockets';
-	import type { Room, User } from '$lib/services/rooms';
-	import * as rooms from '$lib/services/rooms';
+	import { page } from '$app/state';
+	import TgButton from '#lib/components/base/TgButton.svelte';
+	import TgHeadingSub from '#lib/components/base/TgHeadingSub.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
+	import * as localStorage from '#lib/services/localStorage.ts';
+	import { GuesstimatorWebSocket } from '#lib/services/websockets.ts';
+	import type { Room, User } from '#lib/services/rooms.ts';
+	import * as rooms from '#lib/services/rooms.ts';
 	import InvalidRoom from './InvalidRoom.svelte';
 	import { onDestroy, onMount } from 'svelte';
-	import Loader from '$lib/components/icons/Loader.svelte';
+	import Loader from '#lib/components/icons/Loader.svelte';
 	import RoomHeader from './RoomHeader.svelte';
 	import HostControls from './HostControls.svelte';
 	import CardGroup from './CardGroup.svelte';
@@ -20,8 +20,8 @@
 	import { Operation, PendingOperation } from './PendingOperation';
 
 	let notFound = $state(false);
-	const roomId = $page.params.roomId ?? '';
-	const url = $page.url;
+	const roomId = page.params.roomId ?? '';
+	const url = page.url;
 
 	let clearReloadInterval: number;
 	let pingTimeout: number | undefined = undefined;

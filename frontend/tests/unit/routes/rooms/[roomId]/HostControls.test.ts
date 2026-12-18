@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import HostControls from '$routes/rooms/[roomId]/HostControls.svelte';
+import HostControls from '#routes/rooms/[roomId]/HostControls.svelte';
 import userEvent from '@testing-library/user-event';
-import type { Room } from '$lib/services/rooms';
+import type { Room } from '#lib/services/rooms.ts';
 
 function stubRoom(isRevealed = false, users = [{ username: 'host' }]): Room {
 	return {

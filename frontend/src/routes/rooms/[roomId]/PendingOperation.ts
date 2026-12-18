@@ -1,4 +1,4 @@
-import type { Room, User } from '$lib/services/rooms';
+import type { Room, User } from '#lib/services/rooms.ts';
 
 export enum Operation {
 	NOOP = 'NOOP',
