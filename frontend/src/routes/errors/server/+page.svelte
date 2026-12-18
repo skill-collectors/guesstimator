@@ -1,9 +1,9 @@
 <script lang="ts">
 	// TODO read from querystring
 	import { page } from '$app/state';
-	import TgHeadingMain from '$lib/components/base/TgHeadingMain.svelte';
-	import TgLink from '$lib/components/base/TgLink.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
+	import TgHeadingMain from '#lib/components/base/TgHeadingMain.svelte';
+	import TgLink from '#lib/components/base/TgLink.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
 
 	let errorId: string | null = page.url.searchParams.get('errorId');
 	let timestamp: string | null = page.url.searchParams.get('timestamp');

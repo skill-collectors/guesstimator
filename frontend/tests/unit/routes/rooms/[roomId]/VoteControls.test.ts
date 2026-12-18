@@ -1,4 +1,4 @@
-import type { Room, User } from '$lib/services/rooms';
+import type { Room, User } from '#lib/services/rooms.ts';
 import { render } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
 import VoteControls from '$routes/rooms/[roomId]/VoteControls.svelte';

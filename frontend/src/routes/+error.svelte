@@ -1,8 +1,8 @@
 <script>
 	import { page } from '$app/state';
-	import TgHeadingMain from '$lib/components/base/TgHeadingMain.svelte';
-	import TgLink from '$lib/components/base/TgLink.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
+	import TgHeadingMain from '#lib/components/base/TgHeadingMain.svelte';
+	import TgLink from '#lib/components/base/TgLink.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
 	console.log(`${page.status}: ${page.error?.message}`);
 </script>
 

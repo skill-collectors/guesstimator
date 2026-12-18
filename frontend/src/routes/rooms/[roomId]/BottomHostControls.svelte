@@ -1,12 +1,12 @@
 <script lang="ts">
-	import TgButton from '$lib/components/base/TgButton.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
-	import TgHeadingMinor from '$lib/components/base/TgHeadingMinor.svelte';
-	import Loader from '$lib/components/icons/Loader.svelte';
+	import TgButton from '#lib/components/base/TgButton.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
+	import TgHeadingMinor from '#lib/components/base/TgHeadingMinor.svelte';
+	import Loader from '#lib/components/icons/Loader.svelte';
 	import { createEventDispatcher } from 'svelte';
-	import type { Room } from '$lib/services/rooms';
-	import TgInputText from '$lib/components/base/TgInputText.svelte';
-	import TrashIcon from '$lib/components/icons/TrashIcon.svelte';
+	import type { Room } from '#lib/services/rooms.ts';
+	import TgInputText from '#lib/components/base/TgInputText.svelte';
+	import TrashIcon from '#lib/components/icons/TrashIcon.svelte';
 
 	interface Props {
 		roomData: Room;

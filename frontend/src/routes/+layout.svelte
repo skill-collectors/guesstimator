@@ -1,9 +1,9 @@
 <script lang="ts">
 	import '../app.css';
-	import PageMain from '$lib/components/PageMain.svelte';
-	import PageFooter from '$lib/components/PageFooter.svelte';
+	import PageMain from '#lib/components/PageMain.svelte';
+	import PageFooter from '#lib/components/PageFooter.svelte';
 	import { onMount } from 'svelte';
-	import { redirectToErrorPage } from '$lib/services/errorHandler';
+	import { redirectToErrorPage } from '#lib/services/errorHandler.ts';
 	interface Props {
 		children?: import('svelte').Snippet;
 	}

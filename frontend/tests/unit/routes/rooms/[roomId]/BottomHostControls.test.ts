@@ -3,7 +3,7 @@ import { render } from '@testing-library/svelte';
 import { tick } from 'svelte';
 import BottomHostControls from '$routes/rooms/[roomId]/BottomHostControls.svelte';
 import userEvent from '@testing-library/user-event';
-import type { Room } from '$lib/services/rooms';
+import type { Room } from '#lib/services/rooms.ts';
 
 function stubRoom(validSizes = ['1', '2', '3']): Room {
 	return {

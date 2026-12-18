@@ -1,4 +1,4 @@
-import type { Room, User } from '$lib/services/rooms';
+import type { Room, User } from '#lib/services/rooms.ts';
 import { Operation, PendingOperation } from '$routes/rooms/[roomId]/PendingOperation';
 import { describe, expect, it } from 'vitest';
 

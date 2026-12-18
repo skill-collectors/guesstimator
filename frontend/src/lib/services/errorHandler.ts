@@ -1,4 +1,9 @@
-import { ApiEndpointNotFoundError, ApiErrorWithId, ApiOverloadedError, ApiUnknownError } from '$lib/services/rest';
+import {
+	ApiEndpointNotFoundError,
+	ApiErrorWithId,
+	ApiOverloadedError,
+	ApiUnknownError,
+} from '#lib/services/rest.ts';
 
 export function redirectToErrorPage(err: unknown) {
 	console.log(err);

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
 import UnanimousVoteCelebration from '$routes/rooms/[roomId]/UnanimousVoteCelebration.svelte';
-import type { Room, User } from '$lib/services/rooms';
+import type { Room, User } from '#lib/services/rooms.ts';
 
 function makeRoom(votes: Record<string, string>): Room {
 	const users: Array<User> = Object.entries(votes).map((entry) => ({
