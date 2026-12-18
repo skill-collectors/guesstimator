@@ -27,6 +27,6 @@
     "@pulumi/aws": "^7.58.0",
     "@pulumi/aws-apigateway": "^3.0.0",
     "@pulumi/pulumi": "^3.273.0",
-    "typescript": "^5.9.2"
+    "typescript": "^6.0.3"
   }
 }
