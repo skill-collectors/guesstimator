@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render } from '@testing-library/svelte';
-import NewUserForm from '$routes/rooms/[roomId]/NewUserForm.svelte';
+import NewUserForm from '#routes/rooms/[roomId]/NewUserForm.svelte';
 import userEvent from '@testing-library/user-event';
 
 describe('NewUserForm', () => {

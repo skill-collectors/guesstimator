@@ -1,5 +1,5 @@
 import type { Room, User } from '#lib/services/rooms.ts';
-import { Operation, PendingOperation } from '$routes/rooms/[roomId]/PendingOperation';
+import { Operation, PendingOperation } from '#routes/rooms/[roomId]/PendingOperation.ts';
 import { describe, expect, it } from 'vitest';
 
 function stubRoom(user: Partial<User>) {
