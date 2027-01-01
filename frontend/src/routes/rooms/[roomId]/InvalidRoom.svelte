@@ -1,7 +1,7 @@
 <script>
-	import TgHeadingMain from '$lib/components/base/TgHeadingMain.svelte';
-	import TgLink from '$lib/components/base/TgLink.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
+	import TgHeadingMain from '#lib/components/base/TgHeadingMain.svelte';
+	import TgLink from '#lib/components/base/TgLink.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
 </script>
 
 <TgHeadingMain>Couldn't find that room</TgHeadingMain>
@@ -12,6 +12,7 @@
 	If you're sure the room should exist, you can also
 	<TgLink
 		href="https://github.com/skill-collectors/guesstimator/issues/new?assignees=&labels=bug&template=bug_report.md&title="
-		>create a bug report.
+	>
+		create a bug report.
 	</TgLink>
 </TgParagraph>

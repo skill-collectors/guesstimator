@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import Card from '$lib/components/Card.svelte';
+import Card from '#lib/components/Card.svelte';
 
 describe('Card', () => {
 	it('Should display only the username when hidden with no value', () => {

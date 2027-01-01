@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Chart from '$lib/components/Chart.svelte';
-	import type { Room } from '$lib/services/rooms';
+	import Chart from '#lib/components/Chart.svelte';
+	import type { Room } from '#lib/services/rooms.ts';
 	import UnanimousVoteCelebration from './UnanimousVoteCelebration.svelte';
 
 	interface Props {

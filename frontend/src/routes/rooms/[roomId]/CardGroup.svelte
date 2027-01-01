@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Card from '$lib/components/Card.svelte';
-	import type { Room } from '$lib/services/rooms';
+	import Card from '#lib/components/Card.svelte';
+	import type { Room } from '#lib/services/rooms.ts';
 
 	interface Props {
 		roomData: Room;

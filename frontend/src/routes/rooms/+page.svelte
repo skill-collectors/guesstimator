@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { createRoom } from '$lib/services/rooms';
-	import type { Room } from '$lib/services/rooms';
-	import { storeHostData } from '$lib/services/localStorage';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
-	import Loader from '$lib/components/icons/Loader.svelte';
+	import { createRoom } from '#lib/services/rooms.ts';
+	import type { Room } from '#lib/services/rooms.ts';
+	import { storeHostData } from '#lib/services/localStorage.ts';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
+	import Loader from '#lib/components/icons/Loader.svelte';
 
 	let roomData = $state<Room | undefined>(undefined);
 	onMount(async () => {

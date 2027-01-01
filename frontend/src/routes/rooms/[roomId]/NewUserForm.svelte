@@ -1,6 +1,6 @@
 <script lang="ts">
-	import TgButton from '$lib/components/base/TgButton.svelte';
-	import TgInputText from '$lib/components/base/TgInputText.svelte';
+	import TgButton from '#lib/components/base/TgButton.svelte';
+	import TgInputText from '#lib/components/base/TgInputText.svelte';
 
 	let { submit } = $props();
 

@@ -1,15 +1,15 @@
 <script lang="ts">
-	import TgButton from '$lib/components/base/TgButton.svelte';
-	import CopyIcon from '$lib/components/icons/CopyIcon.svelte';
-	import ShareIcon from '$lib/components/icons/ShareIcon.svelte';
-	import QrCodeIcon from '$lib/components/icons/QrCodeIcon.svelte';
-	import QrCode from '$lib/components/QrCode.svelte';
-	import Modal from '$lib/components/Modal.svelte';
-	import TgHeadingSub from '$lib/components/base/TgHeadingSub.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
+	import TgButton from '#lib/components/base/TgButton.svelte';
+	import CopyIcon from '#lib/components/icons/CopyIcon.svelte';
+	import ShareIcon from '#lib/components/icons/ShareIcon.svelte';
+	import QrCodeIcon from '#lib/components/icons/QrCodeIcon.svelte';
+	import QrCode from '#lib/components/QrCode.svelte';
+	import Modal from '#lib/components/Modal.svelte';
+	import TgHeadingSub from '#lib/components/base/TgHeadingSub.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
 
 	interface Props {
-		url: URL;
+		url: Pick<URL, 'href' | 'toString'>;
 	}
 
 	let { url }: Props = $props();

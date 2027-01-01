@@ -1,18 +1,18 @@
 <script>
-	import TgButton from '$lib/components/base/TgButton.svelte';
-	import TgHeadingMain from '$lib/components/base/TgHeadingMain.svelte';
-	import TgHeadingMinor from '$lib/components/base/TgHeadingMinor.svelte';
-	import TgHeadingSub from '$lib/components/base/TgHeadingSub.svelte';
-	import TgInputText from '$lib/components/base/TgInputText.svelte';
-	import TgLink from '$lib/components/base/TgLink.svelte';
-	import TgParagraph from '$lib/components/base/TgParagraph.svelte';
-	import Card from '$lib/components/Card.svelte';
-	import CopyIcon from '$lib/components/icons/CopyIcon.svelte';
-	import QrCodeIcon from '$lib/components/icons/QrCodeIcon.svelte';
-	import ShareIcon from '$lib/components/icons/ShareIcon.svelte';
-	import TrashIcon from '$lib/components/icons/TrashIcon.svelte';
-	import Modal from '$lib/components/Modal.svelte';
-	import QrCode from '$lib/components/QrCode.svelte';
+	import TgButton from '#lib/components/base/TgButton.svelte';
+	import TgHeadingMain from '#lib/components/base/TgHeadingMain.svelte';
+	import TgHeadingMinor from '#lib/components/base/TgHeadingMinor.svelte';
+	import TgHeadingSub from '#lib/components/base/TgHeadingSub.svelte';
+	import TgInputText from '#lib/components/base/TgInputText.svelte';
+	import TgLink from '#lib/components/base/TgLink.svelte';
+	import TgParagraph from '#lib/components/base/TgParagraph.svelte';
+	import Card from '#lib/components/Card.svelte';
+	import CopyIcon from '#lib/components/icons/CopyIcon.svelte';
+	import QrCodeIcon from '#lib/components/icons/QrCodeIcon.svelte';
+	import ShareIcon from '#lib/components/icons/ShareIcon.svelte';
+	import TrashIcon from '#lib/components/icons/TrashIcon.svelte';
+	import Modal from '#lib/components/Modal.svelte';
+	import QrCode from '#lib/components/QrCode.svelte';
 
 	let showModal = $state(false);
 </script>

@@ -94,7 +94,7 @@ export default class Api extends pulumi.ComponentResource {
       });
 
       const usagePlan = new aws.apigateway.UsagePlan(`${name}-UsagePlan`, {
-        description: "Global Usage Plan",
+        description: "Global API Usage Plan",
         apiStages: [
           {
             apiId: api.api.id,

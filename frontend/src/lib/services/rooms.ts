@@ -1,4 +1,4 @@
-import * as rest from '$lib/services/rest';
+import * as rest from '#lib/services/rest.ts';
 
 export interface Room {
 	roomId: string;

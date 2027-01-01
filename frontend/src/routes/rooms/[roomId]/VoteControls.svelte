@@ -1,6 +1,6 @@
 <script lang="ts">
-	import TgButton from '$lib/components/base/TgButton.svelte';
-	import type { Room, User } from '$lib/services/rooms';
+	import TgButton from '#lib/components/base/TgButton.svelte';
+	import type { Room, User } from '#lib/services/rooms.ts';
 
 	interface Props {
 		roomData: Room;

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import RainbowText from '$lib/components/RainbowText.svelte';
-	import TgConfetti from '$lib/components/base/TgConfetti.svelte';
-	import type { Room } from '$lib/services/rooms';
+	import RainbowText from '#lib/components/RainbowText.svelte';
+	import TgConfetti from '#lib/components/base/TgConfetti.svelte';
+	import type { Room } from '#lib/services/rooms.ts';
 
 	interface Props {
 		roomData: Room;
