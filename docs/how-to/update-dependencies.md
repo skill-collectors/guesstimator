@@ -11,7 +11,7 @@ Run `npm check-all` from the project root directory to verify that everything is
 
 ## Merging dependabot PRs
 
-If there are open dependabot PRs and you wan to include them in your branch, you can `cherry-pick` each commit, but you will need to deal with merge conflicts. This bash snippet provides a basic workflow for doing that:
+If there are open dependabot PRs and you want to include them in your branch, you can `cherry-pick` each commit, but you will need to deal with merge conflicts. This bash snippet provides a basic workflow for doing that:
 
 ```bash
 for b in $(git branch -r | grep dependabot | awk '{print $1}'); do
