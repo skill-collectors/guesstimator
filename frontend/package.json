@@ -22,6 +22,7 @@
 		"@playwright/test": "^1.55.0",
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.5.3",
+		"@sveltejs/ts-content-mapper": "^0.2.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/postcss": "^4.1.12",
 		"@testing-library/jest-dom": "^8.0.0",
@@ -39,7 +40,7 @@
 		"svelte": "^5.57.3",
 		"svelte-check": "^4.7.5",
 		"tailwindcss": "^4.0.0",
-		"typescript": "^6.0.3",
+		"typescript": "^7.1.2",
 		"typescript-eslint": "^8.72.1",
 		"vite": "^8.4.4",
 		"vitest": "^5.0.5"
